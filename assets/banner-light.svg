@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 270" role="img" aria-label="Adres Pranata, Software Engineer, Bengkulu, Indonesia">
+  <style>
+    text { font-family: ui-monospace, "JetBrains Mono", "Cascadia Mono", Consolas, Menlo, monospace; font-size: 24px; }
+    .cursor { animation: blink 1s steps(1) 4; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+  </style>
+  <rect x="1" y="1" width="798" height="268" rx="12" fill="#f5f3ee" stroke="#d6d2c8" stroke-width="2"/>
+  <path d="M1 45H799" stroke="#d6d2c8" stroke-width="2"/>
+  <circle cx="27" cy="23" r="6" fill="#d6d2c8"/>
+  <circle cx="47" cy="23" r="6" fill="#d6d2c8"/>
+  <circle cx="67" cy="23" r="6" fill="#ff5b1f"/>
+  <text x="36" y="94"><tspan fill="#bc3408">$</tspan><tspan fill="#111110"> whoami</tspan></text>
+  <text x="36" y="172" fill="#111110" textLength="546" lengthAdjust="spacingAndGlyphs" style="font-size:70px;font-weight:700">Adres Pranata</text>
+  <rect class="cursor" x="596" y="118" width="34" height="56" fill="#ff5b1f"/>
+  <text x="36" y="230"><tspan fill="#bc3408">Software Engineer</tspan><tspan fill="#6b6a64"> @ Bengkulu, Indonesia</tspan></text>
+</svg>

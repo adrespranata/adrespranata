@@ -1,6 +1,7 @@
-# Adres Pranata
-
-**Software Engineer** · Bengkulu, Indonesia
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="Adres Pranata, Software Engineer, Bengkulu, Indonesia" width="100%">
+</picture>
 
 I build and maintain operational web apps for the port logistics
 sector, from running legacy systems to re-engineering them on a modern stack.
